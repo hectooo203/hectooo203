@@ -13,7 +13,7 @@
 
 ---
 
-## 🧠 Sobre mí
+<img src="./Assets/titulo-sobre-mi.svg" alt="01 - Quién soy" width="100%" />
 
 <p align="center">
   <img src="./Assets/sobre-mi.svg" width="100%" alt="Héctor Martínez: estudiante de DAM, responsable de IT, busca su primera oportunidad como programador"/>
