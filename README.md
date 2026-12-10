@@ -93,7 +93,7 @@
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hector-martinez-garcia">
+  <a href="[https://www.linkedin.com/in/hector-martinez-garcia](https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/)">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar por LinkedIn" />
   </a>
     
