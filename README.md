@@ -48,11 +48,13 @@
 
 ## 📂 Repositorios
 
-| | Repo | Contenido |
-|---|---|---|
-| ☕ | [java](https://github.com/hectooo203/java) | Ejercicios de 2º DAM: POO y ficheros |
-| 🐍 | [python](https://github.com/hectooo203/python) | Programación paralela y scripts de administración |
-| 🎯 | [Flutter](https://github.com/hectooo203/Flutter) | Ejercicios en Dart y Flutter |
-| 🤖 | [Android](https://github.com/hectooo203/Android) | Prácticas en Android Studio con Kotlin |
+<p align="center">
+  <a href="https://github.com/hectooo203/java"><img src="./assets/repo-java.svg" width="48%" alt="Repositorio java"/></a>
+  <a href="https://github.com/hectooo203/python"><img src="./assets/repo-python.svg" width="48%" alt="Repositorio python"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/hectooo203/Flutter"><img src="./assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter"/></a>
+  <a href="https://github.com/hectooo203/Android"><img src="./assets/repo-android.svg" width="48%" alt="Repositorio Android"/></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt=""/>
