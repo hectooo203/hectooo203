@@ -36,12 +36,12 @@
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hectooo203&layout=donut&theme=tokyonight&hide_border=true" alt="Lenguajes"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hectooo203&show_icons=true&theme=tokyonight&hide_border=true&hide=stars" alt="Estadísticas"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" alt="Perfil"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Lenguajes por commits"/>
 </p>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hectooo203&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Actividad"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Repos por lenguaje"/>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="Estadísticas"/>
 </p>
 
 ---
