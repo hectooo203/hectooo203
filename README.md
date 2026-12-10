@@ -38,6 +38,10 @@
 
 <br>
 
+<img src="./Assets/titulo-tecnologias.svg" alt="01 - Quién soy" width="100%" />
+
+<br>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,kotlin,dart,flutter,androidstudio&theme=dark" alt="Java, Python, Kotlin, Dart, Flutter y Android Studio" />
   <br><br>
