@@ -35,7 +35,7 @@
 ## 📈 Nivel actual
 
 <p align="center">
-  <img src="./assets/nivel.svg" width="100%" alt="Nivel actual por tecnología"/>
+  <img src="./Assets/nivel.svg" width="100%" alt="Nivel actual por tecnología"/>
 </p>
 
 ---
