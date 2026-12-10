@@ -32,15 +32,10 @@
 
 ---
 
-## 📊 Estadísticas
+## 📈 Nivel actual
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" alt="Perfil"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Lenguajes por commits"/>
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Repos por lenguaje"/>
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="Estadísticas"/>
+  <img src="./assets/nivel.svg" width="100%" alt="Nivel actual por tecnología"/>
 </p>
 
 ---
