@@ -21,7 +21,7 @@
 
 ---
 
-## 🛠️ Tecnologías
+<img src="./Assets/titulo-tecnologias.svg" alt="02 - Con qué trabajo" width="100%" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,kotlin,dart,flutter,androidstudio&theme=dark" alt="Lenguajes y frameworks"/>
@@ -32,7 +32,7 @@
 
 ---
 
-## 📈 Nivel actual
+<img src="./Assets/titulo-nivel.svg" alt="03 - Dónde estoy" width="100%" />
 
 <p align="center">
   <img src="./Assets/nivel.svg" width="100%" alt="Nivel actual por tecnología"/>
@@ -40,7 +40,7 @@
 
 ---
 
-## 📂 Repositorios
+<img src="./Assets/titulo-repositorios.svg" alt="04 - Lo que he hecho" width="100%" />
 
 <p align="center">
   <a href="https://github.com/hectooo203/java"><img src="./Assets/repo-java.svg" width="48%" alt="Repositorio java"/></a>
@@ -50,5 +50,7 @@
   <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter"/></a>
   <a href="https://github.com/hectooo203/Android"><img src="./Assets/repo-android.svg" width="48%" alt="Repositorio Android"/></a>
 </p>
+
+<img src="./Assets/titulo-contacto.svg" alt="05 - Hábleme / Hablemos" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt=""/>
