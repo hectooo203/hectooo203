@@ -15,10 +15,9 @@
 
 ## 🧠 Sobre mí
 
-- 🎓 Cursando **DAM** en Las Naves Salesianos
-- 💼 Responsable de IT en una empresa del sector del taller (formación previa en **Sistemas y Redes**)
-- 🌱 Ahora mismo: terminando una app **Flutter** y aprendiendo **programación paralela** en Python
-- 📍 Algete, Madrid
+<p align="center">
+  <img src="./Assets/sobre-mi.svg" width="100%" alt="Héctor Martínez: estudiante de DAM, responsable de IT, busca su primera oportunidad como programador"/>
+</p>
 
 ---
 
