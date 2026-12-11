@@ -90,34 +90,14 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>ReporteroUrbano360</h3>
-      <p>App Android de reseña multimedia: foto, audio y un vúmetro propio. Kotlin con Views.</p>
-      <p><sub>Estado: TODO (en desarrollo / entregada)</sub></p>
-      <a href="https://github.com/hectooo203/Android">Ver código</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Dashboard en Flutter</h3>
-      <p>Maqueta web con 4 pantallas: Resumen, Activos, Operaciones y Personal.</p>
-      <p><sub>Estado: en desarrollo</sub></p>
-      <a href="https://github.com/hectooo203/Flutter">Ver código</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>System &amp; Server Manager CLI</h3>
-      <p>TODO: qué hace en una línea.</p>
-      <a href="https://github.com/hectooo203/python">Ver código</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Programación paralela en Python</h3>
-      <p>Ejercicios de programación de servicios y procesos.</p>
-      <a href="https://github.com/hectooo203/python">Ver código</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/hectooo203/Android"><img src="./Assets/proyecto-reportero.svg" width="48%" alt="ReporteroUrbano360: app Android de reseña multimedia" /></a>
+  <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/proyecto-dashboard.svg" width="48%" alt="Dashboard Flutter: dashboard web con 4 pantallas" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hectooo203/python"><img src="./Assets/proyecto-gestor.svg" width="48%" alt="Gestor de procesos en Python" /></a>
+</p>
 
 ---
 
