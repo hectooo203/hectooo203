@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
+&nbsp;&nbsp;
 <a href="https://github.com/hectooo203?tab=repositories">
   <img src="https://img.shields.io/badge/Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios en GitHub" />
 </a>
@@ -19,13 +19,16 @@
 </div>
 
 <br>
+<br>
 
 ---
 
 <br>
+<br>
 
 <img src="./Assets/titulo-sobre-mi.svg" alt="01 - Quién soy" width="100%" />
 
+<br>
 <br>
 
 <p align="center">
@@ -39,29 +42,36 @@
 </p>
 
 <br>
+<br>
 
 ---
 
+<br>
 <br>
 
 <img src="./Assets/titulo-tecnologias.svg" alt="02 - Con qué trabajo" width="100%" />
 
 <br>
+<br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,kotlin,dart,flutter,androidstudio&theme=dark" alt="Java, Python, Kotlin, Dart, Flutter y Android Studio" />
-  <br><br>
+  <br>
+  <br>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,ubuntu,vscode&theme=dark" alt="MySQL, Git, GitHub, Linux, Ubuntu y VS Code" />
 </p>
 
+<br>
 <br>
 
 ---
 
 <br>
+<br>
 
 <img src="./Assets/titulo-nivel.svg" alt="03 - Dónde estoy" width="100%" />
 
+<br>
 <br>
 
 <p align="center">
@@ -69,53 +79,82 @@
 </p>
 
 <br>
-
----
-
-<br>
-
-<img src="./Assets/titulo-repositorios.svg" alt="04 - Lo que he hecho" width="100%" />
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/hectooo203/java"><img src="./Assets/repo-java.svg" width="48%" alt="Repositorio Java" /></a>
-  <a href="https://github.com/hectooo203/python"><img src="./Assets/repo-python.svg" width="48%" alt="Repositorio Python" /></a>
-  <br><br>
-  <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter" /></a>
-  <a href="https://github.com/hectooo203/Android"><img src="./Assets/repo-android.svg" width="48%" alt="Repositorio Android" /></a>
-</p>
-
 <br>
 
 ---
+
+<br>
+<br>
+
+<img src="./Assets/titulo-proyectos.svg" alt="04 - Lo que construyo" width="100%" />
+
+<br>
+<br>
 
 <p align="center">
   <a href="https://github.com/hectooo203/Android"><img src="./Assets/proyecto-reportero.svg" width="48%" alt="ReporteroUrbano360: app Android de reseña multimedia" /></a>
+  &nbsp;
   <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/proyecto-dashboard.svg" width="48%" alt="Dashboard Flutter: dashboard web con 4 pantallas" /></a>
 </p>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/hectooo203/python"><img src="./Assets/proyecto-gestor.svg" width="48%" alt="Gestor de procesos en Python" /></a>
 </p>
 
+<br>
+<br>
+
 ---
 
 <br>
+<br>
 
-<img src="./Assets/titulo-contacto.svg" alt="05 - Hablemos" width="100%" />
+<img src="./Assets/titulo-repositorios.svg" alt="05 - Todo el código" width="100%" />
 
+<br>
+<br>
+
+<p align="center">
+  <a href="https://github.com/hectooo203/java"><img src="./Assets/repo-java.svg" width="48%" alt="Repositorio Java" /></a>
+  &nbsp;
+  <a href="https://github.com/hectooo203/python"><img src="./Assets/repo-python.svg" width="48%" alt="Repositorio Python" /></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter" /></a>
+  &nbsp;
+  <a href="https://github.com/hectooo203/Android"><img src="./Assets/repo-android.svg" width="48%" alt="Repositorio Android" /></a>
+</p>
+
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
+<img src="./Assets/titulo-contacto.svg" alt="06 - Hablemos" width="100%" />
+
+<br>
 <br>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar por LinkedIn" />
   </a>
+
   <a href="https://github.com/hectooo203/hectooo203/raw/main/CV/CV-Hector-Martinez.pdf">
-    <img src="https://img.shields.io/badge/Descargar_CV-PDF-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV en PDF" />
+    <img src="./Assets/boton-cv.svg" alt="Descargar CV en PDF" />
   </a>
 </p>
+-->
 
+<br>
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="" />
