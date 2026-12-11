@@ -4,14 +4,14 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=38BDF8¢er=true&vCenter=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Estudiante+de+DAM;%E2%98%95+Java+%C2%B7+%F0%9F%90%8D+Python+%C2%B7+%F0%9F%93%B1+Flutter+%C2%B7+Kotlin;%F0%9F%9A%80+Buscando+mi+primera+oportunidad+como+programador)](https://github.com/hectooo203)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Estudiante+de+DAM;%E2%98%95+Java+%C2%B7+%F0%9F%90%8D+Python+%C2%B7+%F0%9F%93%B1+Flutter+%C2%B7+Kotlin;%F0%9F%9A%80+Buscando+mi+primera+oportunidad+como+programador)](https://github.com/hectooo203)
 
 <br>
 
 <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-  
+
 <a href="https://github.com/hectooo203?tab=repositories">
   <img src="https://img.shields.io/badge/Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios en GitHub" />
 </a>
@@ -29,6 +29,12 @@
 <br>
 
 <p align="center">
+  Estudio DAM y, por las mañanas, trabajo como responsable de IT en un taller, así que combino la programación con una base en sistemas y redes. Fuera de clase me gusta ampliar por mi cuenta los ejercicios que hacemos. Busco unas prácticas o un primer puesto como programador donde seguir aprendiendo.
+</p>
+
+<br>
+
+<p align="center">
   <img src="./Assets/sobre-mi.svg" width="100%" alt="Sobre mí" />
 </p>
 
@@ -38,7 +44,7 @@
 
 <br>
 
-<img src="./Assets/titulo-tecnologias.svg" alt="01 - Quién soy" width="100%" />
+<img src="./Assets/titulo-tecnologias.svg" alt="02 - Con qué trabajo" width="100%" />
 
 <br>
 
@@ -74,11 +80,9 @@
 
 <p align="center">
   <a href="https://github.com/hectooo203/java"><img src="./Assets/repo-java.svg" width="48%" alt="Repositorio Java" /></a>
-   
   <a href="https://github.com/hectooo203/python"><img src="./Assets/repo-python.svg" width="48%" alt="Repositorio Python" /></a>
   <br><br>
   <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter" /></a>
-   
   <a href="https://github.com/hectooo203/Android"><img src="./Assets/repo-android.svg" width="48%" alt="Repositorio Android" /></a>
 </p>
 
@@ -96,12 +100,8 @@
   <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar por LinkedIn" />
   </a>
-    
-  <a href="https://github.com/hectooo203">
-    <img src="https://img.shields.io/badge/GitHub-hectooo203-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub" />
-  </a>
 </p>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120§ion=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="" />
