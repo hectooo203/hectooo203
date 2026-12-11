@@ -131,11 +131,9 @@
   <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar por LinkedIn" />
   </a>
-  <p align="center">
-  <a href="https://github.com/hectooo203/hectooo203/raw/main/Assets/CV-Hector-Martinez.pdf">
+  <a href="https://github.com/hectooo203/hectooo203/raw/main/CV/CV-Hector-Martinez.pdf">
     <img src="https://img.shields.io/badge/Descargar_CV-PDF-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV en PDF" />
   </a>
-</p>
 </p>
 
 <br>
