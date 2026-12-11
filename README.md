@@ -90,6 +90,37 @@
 
 ---
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ReporteroUrbano360</h3>
+      <p>App Android de reseña multimedia: foto, audio y un vúmetro propio. Kotlin con Views.</p>
+      <p><sub>Estado: TODO (en desarrollo / entregada)</sub></p>
+      <a href="https://github.com/hectooo203/Android">Ver código</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Dashboard en Flutter</h3>
+      <p>Maqueta web con 4 pantallas: Resumen, Activos, Operaciones y Personal.</p>
+      <p><sub>Estado: en desarrollo</sub></p>
+      <a href="https://github.com/hectooo203/Flutter">Ver código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>System &amp; Server Manager CLI</h3>
+      <p>TODO: qué hace en una línea.</p>
+      <a href="https://github.com/hectooo203/python">Ver código</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Programación paralela en Python</h3>
+      <p>Ejercicios de programación de servicios y procesos.</p>
+      <a href="https://github.com/hectooo203/python">Ver código</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 <br>
 
 <img src="./Assets/titulo-contacto.svg" alt="05 - Hablemos" width="100%" />
@@ -100,6 +131,11 @@
   <a href="https://www.linkedin.com/in/hector-mart%C3%ADnez-garc%C3%ADa-992585267/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar por LinkedIn" />
   </a>
+  <p align="center">
+  <a href="https://github.com/hectooo203/hectooo203/raw/main/Assets/CV-Hector-Martinez.pdf">
+    <img src="https://img.shields.io/badge/Descargar_CV-PDF-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV en PDF" />
+  </a>
+</p>
 </p>
 
 <br>
