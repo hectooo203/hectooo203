@@ -32,7 +32,7 @@
 <br>
 
 <p align="center">
-  Estudio DAM y, por las mañanas, trabajo como responsable de IT en un taller, así que combino la programación con una base en sistemas y redes. Fuera de clase me gusta ampliar por mi cuenta los ejercicios que hacemos. Busco unas prácticas o un primer puesto como programador donde seguir aprendiendo.
+  Estudio DAM y trabajo como responsable de IT en un taller, así que combino la programación con una base en sistemas y redes. Fuera de clase me gusta ampliar por mi cuenta los ejercicios que hacemos. Busco unas prácticas o un primer puesto como programador donde seguir aprendiendo.
 </p>
 
 <br>
@@ -86,21 +86,13 @@
 <br>
 <br>
 
-<img src="./Assets/titulo-proyectos.svg" alt="04 - Lo que construyo" width="100%" />
+<img src="./Assets/titulo-experiencia.svg" alt="04 - Mi trabajo" width="100%" />
 
 <br>
 <br>
 
 <p align="center">
-  <a href="https://github.com/hectooo203/Android"><img src="./Assets/proyecto-reportero.svg" width="48%" alt="ReporteroUrbano360: app Android de reseña multimedia" /></a>
-  &nbsp;
-  <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/proyecto-dashboard.svg" width="48%" alt="Dashboard Flutter: dashboard web con 4 pantallas" /></a>
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/hectooo203/python"><img src="./Assets/proyecto-gestor.svg" width="48%" alt="Gestor de procesos en Python" /></a>
+  <img src="./Assets/experiencia.svg" width="100%" alt="Mi trabajo en IT: recibo las incidencias, resuelvo las menores y derivo el resto" />
 </p>
 
 <br>
@@ -111,7 +103,32 @@
 <br>
 <br>
 
-<img src="./Assets/titulo-repositorios.svg" alt="05 - Todo el código" width="100%" />
+<img src="./Assets/titulo-proyectos.svg" alt="05 - Lo que construyo" width="100%" />
+
+<br>
+<br>
+
+<p align="center">
+  <a href="https://github.com/hectooo203/proyectos/tree/main/ReporteroUrbano360"><img src="./Assets/proyecto-reportero.svg" width="48%" alt="ReporteroUrbano360: app Android de reseña multimedia" /></a>
+  &nbsp;
+  <a href="https://github.com/hectooo203/proyectos/tree/main/PersonalTrack"><img src="./Assets/proyecto-dashboard.svg" width="48%" alt="personalTrack: dashboard web con Flutter" /></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/hectooo203/proyectos/tree/main/GestorDeProcesos"><img src="./Assets/proyecto-gestor.svg" width="48%" alt="Gestor de procesos en Python" /></a>
+</p>
+
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
+<img src="./Assets/titulo-repositorios.svg" alt="06 - Todo el código" width="100%" />
 
 <br>
 <br>
@@ -120,11 +137,8 @@
   <a href="https://github.com/hectooo203/java"><img src="./Assets/repo-java.svg" width="48%" alt="Repositorio Java" /></a>
   &nbsp;
   <a href="https://github.com/hectooo203/python"><img src="./Assets/repo-python.svg" width="48%" alt="Repositorio Python" /></a>
-</p>
-
-<br>
-
-<p align="center">
+  <br>
+  <br>
   <a href="https://github.com/hectooo203/Flutter"><img src="./Assets/repo-flutter.svg" width="48%" alt="Repositorio Flutter" /></a>
   &nbsp;
   <a href="https://github.com/hectooo203/Android"><img src="./Assets/repo-android.svg" width="48%" alt="Repositorio Android" /></a>
@@ -138,7 +152,7 @@
 <br>
 <br>
 
-<img src="./Assets/titulo-contacto.svg" alt="06 - Hablemos" width="100%" />
+<img src="./Assets/titulo-contacto.svg" alt="07 - Hablemos" width="100%" />
 
 <br>
 <br>
